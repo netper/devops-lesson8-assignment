@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: task4
+  namespace: default
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/netper/devops-lesson8-assignment.git
+    targetRevision: HEAD
+    path: task4
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  syncPolicy:
+    automated: 
+      prune: true
+      selfHeal: true
