@@ -1,2 +1,1 @@
 serviceType: NodePort
-nodePort: 30080
